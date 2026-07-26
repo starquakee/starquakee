@@ -8,6 +8,6 @@
 
 ## GitHub stats
 
-<p align="center">
+<p align="left">
   <img alt="STAR-QUAKE's GitHub stats" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=starquakee&count_private=true&show_icons=true&include_all_commits=true" />
 </p>
