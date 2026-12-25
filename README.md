@@ -3,7 +3,7 @@
 ## About me
 
 - 🎓 Student at **SUSTech**
-- 💼 Intern on the **Harness team at Moonshot AI**
+- 💼 Previously interned at MoonshotAI (Harness Team).
 - 📫 Reach me at [chenchenfengcn@gmail.com](mailto:chenchenfengcn@gmail.com)
 
 ## GitHub stats
