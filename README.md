@@ -2,7 +2,7 @@
 
 ## About me
 
-- 🎓 Student at **SUSTech**
+- 🛠️ Focus on **harness engineering**
 - 💼 Previously interned at MoonshotAI (Harness Team).
 - 📫 Reach me at [chenchenfengcn@gmail.com](mailto:chenchenfengcn@gmail.com)
 
